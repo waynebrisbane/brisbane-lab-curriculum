@@ -1,0 +1,22 @@
+# Simulated teaching data only. Block everything else.
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.dta
+*.rds
+*.parquet
+*.dcm
+*.nii
+*.nii.gz
+data/
+private/
+students/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Test-run notebooks (cell outputs). Source notebooks stay unexecuted.
+executed/
+*.executed.ipynb
+# Allowed: examples/sim_*.csv (simulated, no patient information)
+!skills/*/examples/sim_*.csv
